@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const notes = (await getCollection('notes')).sort((a, b) => b.data.date - a.data.date);
+---
+<Base title="Notes">
+  <h1>Notes</h1>
+  {notes.map((note) => (
+    <a class="card note" href={`/notes/${note.id}/`}>
+      <h3>{note.data.title}</h3>
+      <p>{note.data.summary}</p>
+      <span class="muted">{note.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</span>
+    </a>
+  ))}
+</Base>

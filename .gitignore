@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+.env
+
+# Not part of the website, and may hold private data
+celery-demo/
+*.drawio
+*.bkp
+.claude/

@@ -1,0 +1,8 @@
+---
+const { project } = Astro.props;
+---
+<a class="card" href={`/projects/${project.id}/`}>
+  <h3>{project.data.title} <span class="muted">· {project.data.status}</span></h3>
+  <p>{project.data.summary}</p>
+  <div class="row">{project.data.stack.map((t) => <span class="tag">{t}</span>)}</div>
+</a>

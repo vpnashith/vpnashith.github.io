@@ -4,7 +4,9 @@ title: "Goechala Trek"
 summary: "An 11-day Himalayan trek in West Sikkim with Trek The Himalayas."
 ---
 
-I went on the 11-day Goechala Trek in the Himalayas with Trek The Himalayas. ## About the trek
+I went on the 11-day Goechala Trek in the Himalayas. I traveled with [Trek The Himalayas](https://trekthehimalayas.com/) and had a great experience—definitely recommend them.
+
+## About the trek
 
 - **Where:** West Sikkim, starting and ending at Yuksom
 - **Length:** 11 days, about 73 to 92 km depending on the route

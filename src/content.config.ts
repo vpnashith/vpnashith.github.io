@@ -27,4 +27,13 @@ const pages = defineCollection({
   schema: z.object({ title: z.string() }),
 });
 
-export const collections = { projects, notes, pages };
+const travel = defineCollection({
+  loader: glob({ pattern: '*.md', base: './content/travel' }),
+  schema: z.object({
+    title: z.string(),
+    summary: z.string(),
+    date: z.coerce.date().optional(),
+  }),
+});
+
+export const collections = { projects, notes, pages, travel };

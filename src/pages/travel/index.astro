@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate } from '../../data/formatDate.js';
+// newest first; trips without a date come last
+const trips = (await getCollection('travel')).sort(
+  (a, b) => (b.data.date ?? 0) - (a.data.date ?? 0) || a.id.localeCompare(b.id, undefined, { numeric: true }),
+);
+---
+<Base title="Travel">
+  <h1>Travel</h1>
+  <p class="muted">I love to travel! Every trip brings a new story, and here they are, one by one.</p>
+  <div class="grid">
+    {trips.map((trip) => (
+      <a class="card" href={`/travel/${trip.id}/`}>
+        <h3>{trip.data.title}</h3>
+        <p>{trip.data.summary}</p>
+        <span class="muted">{formatDate(trip.data.date)}</span>
+      </a>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,15 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate } from '../../data/formatDate.js';
+export async function getStaticPaths() {
+  return (await getCollection('travel')).map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Base title={entry.data.title}>
+  <h1>{entry.data.title}</h1>
+  <p class="muted">{formatDate(entry.data.date)}</p>
+  <Content />
+</Base>

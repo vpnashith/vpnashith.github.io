@@ -95,6 +95,10 @@ const path = Astro.url.pathname;
   .button:hover { background:var(--hover); border-color:var(--hover); }
   .button.ghost { background:var(--card); color:var(--blue-dark); }
   .button.ghost:hover { background:var(--tint); border-color:var(--blue-dark); }
+  .social { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:28px 0 0; padding:0; list-style:none; }
+  .social a { display:flex; align-items:center; gap:8px; padding:8px 14px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--navy); font-size:14px; font-weight:600; text-decoration:none; }
+  .social a:hover, .social a:focus-visible { border-color:var(--blue); color:var(--blue-dark); }
+  .social svg { width:20px; height:20px; fill:currentColor; }
   .muted { color:var(--muted); font-weight:400; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap:16px; }
   .row { display:flex; flex-wrap:wrap; gap:8px; }

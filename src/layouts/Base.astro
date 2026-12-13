@@ -110,6 +110,7 @@ const path = Astro.url.pathname;
   .card.note { border-top-width:1px; border-left:4px solid var(--blue); margin-bottom:16px; }
   pre { overflow-x:auto; padding:16px; border-radius:8px; }
   main img { max-width:100%; height:auto; }
+  main p img[src^="/images/travel/"] { display:block; width:auto; max-height:80vh; margin:16px auto; border-radius:14px; }
   main table { display:block; overflow-x:auto; border-collapse:collapse; }
   main th, main td { border:1px solid var(--line); padding:8px 14px; text-align:left; }
   @media (prefers-reduced-motion: reduce) { .card { transition:none; } }

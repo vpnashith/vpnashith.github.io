@@ -1,4 +1,5 @@
 ---
+image: /images/tiles/queue.svg
 title: "Message queues and Celery"
 summary: "How to move slow work out of a request and run it in the background."
 date: 2026-12-12

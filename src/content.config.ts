@@ -7,6 +7,7 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    image: z.string().optional(),
     status: z.string(),
     stack: z.array(z.string()),
     order: z.number(),
@@ -18,6 +19,7 @@ const notes = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    image: z.string().optional(),
     date: z.coerce.date(),
   }),
 });
@@ -32,6 +34,7 @@ const travel = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    image: z.string().optional(),
     date: z.coerce.date().optional(),
   }),
 });

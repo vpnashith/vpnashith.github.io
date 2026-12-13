@@ -1,4 +1,5 @@
 ---
+image: /images/tiles/post.svg
 title: "LinkedIn Post Generator"
 summary: "A Streamlit app that uses an LLM to write LinkedIn posts in a chosen author's style."
 status: "Personal project"

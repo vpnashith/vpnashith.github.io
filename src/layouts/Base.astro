@@ -5,7 +5,7 @@ const nav = [
   ['/', 'Home'],
   ['/projects/', 'Projects'],
   ['/notes/', 'Notes'],
-  ['/travel/', 'Travel'],
+  ...(site.showTravel ? [['/travel/', 'Travel']] : []),
   ['/now/', 'Now'],
 ];
 const path = Astro.url.pathname;
@@ -42,7 +42,6 @@ const path = Astro.url.pathname;
       </nav>
     </div></header>
     <main><slot /></main>
-    <footer><div class="wrap">Notes and projects by {site.name}</div></footer>
     <script is:inline>
       document.getElementById('theme-toggle').addEventListener('click', () => {
         const root = document.documentElement;
@@ -57,13 +56,13 @@ const path = Astro.url.pathname;
   :root {
     --bg:#fff; --fg:#121212; --navy:#011845; --muted:#616161; --line:#dbe6fb;
     --blue:#0055ff; --blue-dark:#004ce5; --cyan:#06b6d4; --tint:#eef4ff;
-    --card:#fff; --on-accent:#fff; --header:rgba(255,255,255,.88); --footer:#011845; --hover:#011845;
+    --card:#fff; --on-accent:#fff; --header:rgba(255,255,255,.88); --hover:#011845;
     color-scheme: light;
   }
   :root[data-theme="dark"] {
     --bg:#0b1220; --fg:#e2e8f0; --navy:#f1f5f9; --muted:#a5b4c8; --line:#25344f;
     --blue:#5b9bff; --blue-dark:#5b9bff; --cyan:#2dd4bf; --tint:#152238;
-    --card:#111c30; --on-accent:#07142b; --header:rgba(11,18,32,.88); --footer:#060b16; --hover:#8ab8ff;
+    --card:#111c30; --on-accent:#07142b; --header:rgba(11,18,32,.88); --hover:#8ab8ff;
     color-scheme: dark;
   }
   * { box-sizing: border-box; }
@@ -113,7 +112,5 @@ const path = Astro.url.pathname;
   main img { max-width:100%; height:auto; }
   main table { display:block; overflow-x:auto; border-collapse:collapse; }
   main th, main td { border:1px solid var(--line); padding:8px 14px; text-align:left; }
-  footer { background:var(--footer); color:#c9d8f5; font-size:14px; }
-  footer .wrap { padding-block:24px; text-align:center; }
   @media (prefers-reduced-motion: reduce) { .card { transition:none; } }
 </style>

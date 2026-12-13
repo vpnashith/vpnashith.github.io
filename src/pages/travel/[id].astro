@@ -2,7 +2,9 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { formatDate } from '../../data/formatDate.js';
+import { site } from '../../data/site.js';
 export async function getStaticPaths() {
+  if (!site.showTravel) return [];
   return (await getCollection('travel')).map((entry) => ({ params: { id: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;

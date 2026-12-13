@@ -1,4 +1,5 @@
 ---
+image: /images/tiles/heartbeat.svg
 title: "ECG Classification with Federated Learning"
 summary: "Three clients train one heartbeat classifier together without sharing their ECG data."
 status: "Completed in 2023"

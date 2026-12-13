@@ -1,4 +1,5 @@
 ---
+image: /images/tiles/beach.svg
 title: "Trip 2: [Place]"
 summary: "[One line about this trip.]"
 ---

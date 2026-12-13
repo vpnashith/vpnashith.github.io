@@ -8,3 +8,6 @@ celery-demo/
 *.drawio
 *.bkp
 .claude/
+
+# Original photos and videos, not yet cleaned
+incoming/

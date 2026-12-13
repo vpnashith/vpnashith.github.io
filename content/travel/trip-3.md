@@ -1,22 +1,7 @@
 ---
-image: /images/tiles/road.svg
-title: "Trip 3: [Place]"
-summary: "[One line about this trip.]"
+image: /images/tiles/lantern.svg
+title: "Taiwan"
+summary: "An on-site duty trip from my office."
 ---
 
-## The trip
-
-[When you went, who with and why this place.]
-
-## Highlights
-
-- [Highlight 1]
-- [Highlight 2]
-
-## Photos
-
-[Photos from the trip.]
-
-## Tips
-
-[What someone visiting should know.]
+I went to Taiwan for on-site duty from my office. Photos and stories from this trip are coming soon.

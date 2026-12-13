@@ -1,22 +1,7 @@
 ---
-image: /images/tiles/beach.svg
-title: "Trip 2: [Place]"
-summary: "[One line about this trip.]"
+image: /images/tiles/temple.svg
+title: "Thailand"
+summary: "My trip to Thailand."
 ---
 
-## The trip
-
-[When you went, who with and why this place.]
-
-## Highlights
-
-- [Highlight 1]
-- [Highlight 2]
-
-## Photos
-
-[Photos from the trip.]
-
-## Tips
-
-[What someone visiting should know.]
+Photos and stories from this trip are coming soon.

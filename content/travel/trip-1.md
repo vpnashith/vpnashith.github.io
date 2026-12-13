@@ -1,22 +1,25 @@
 ---
 image: /images/tiles/mountain.svg
-title: "Trip 1: [Place]"
-summary: "[One line about this trip.]"
+title: "Goechala Trek"
+summary: "An 11-day Himalayan trek in West Sikkim with Trek The Himalayas."
 ---
 
-## The trip
+I went on the 11-day Goechala Trek in the Himalayas with Trek The Himalayas. Photos and stories from this trip are coming soon.
 
-[When you went, who with and why this place.]
+## About the trek
 
-## Highlights
+- **Where:** West Sikkim, starting and ending at Yuksom
+- **Length:** 11 days, about 73 to 92 km depending on the route
+- **Highest point:** about 4,600 m (15,100 ft) at View Point 1; the Goecha La pass itself is about 4,940 m (16,200 ft)
+- **Difficulty:** moderate to difficult
+- **Best seasons:** spring and autumn
 
-- [Highlight 1]
-- [Highlight 2]
+## The route
 
-## Photos
+Yuksom, Sachen, Tshoka, Dzongri, Thansing, Lamuney and on towards Goecha La.
 
-[Photos from the trip.]
+## What you see
 
-## Tips
+Close views of Kanchenjunga, the world's third-highest mountain, along with peaks such as Pandim, Kabru and Rathong. Rhododendrons bloom along the way in spring.
 
-[What someone visiting should know.]
+*These are general details about the trek. Check current permits and routes with a registered operator before you plan yours.*

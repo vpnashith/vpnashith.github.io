@@ -1,6 +1,6 @@
-# Portfolio (demo)
+# Portfolio
 
-Astro site with placeholder content.
+My portfolio site, built with Astro.
 
 On Windows, double-click `start.bat` to run it.
 

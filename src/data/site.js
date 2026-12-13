@@ -1,5 +1,5 @@
 export const site = {
   name: 'Nashith',
-  role: '[Your engineering field]',
-  intro: '[Two lines about who you are, what you build and what you are looking for.]',
+  role: 'Software Development Engineer',
+  intro: 'I am a software engineer who designs backend services with Python and MongoDB, and I enjoy system design. I am sharing my notes and projects here, so feel free to explore them.',
 };

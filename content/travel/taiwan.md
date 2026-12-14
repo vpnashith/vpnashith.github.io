@@ -5,7 +5,18 @@ title: "Taiwan"
 summary: "An on-site duty trip from office."
 ---
 
-I went to Taiwan for on-site duty from office. Photos and stories from this trip are coming soon.
+I went to Taiwan for on-site duty from office.
+
+## Alishan
+
+Alishan is a mountain area in Chiayi County, known for its ancient cypress forests, seas of clouds and sunrise views. A narrow-gauge forest railway winds up into the hills, and the region grows well-known high-mountain oolong tea. Mist often drifts through the trees, as it did during our visit.
+
+## Photos
+
+![Two visitors talking by a wooden railing with misty forest behind them](/images/travel/taiwan/alishan-mist.jpg)
+![Two visitors leaning on a wooden railing above a foggy forest](/images/travel/taiwan/alishan-walkway.jpg)
+
+![A group of eight friends posing in front of a railing with green hills behind](/images/travel/taiwan/group-wide.jpg)
 
 ## Videos
 

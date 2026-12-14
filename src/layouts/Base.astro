@@ -134,6 +134,9 @@ const parent = parts.length > 1 ? `/${parts[0]}/` : '/';
     main p:has(> img:nth-of-type(3)) { display:flex; flex-wrap:wrap; }
     main p:has(> img:nth-of-type(3)) img { width:calc((100% - 28px) / 3); height:auto; }
   }
+  /* wide photos (file name ends in -wide) keep their own shape */
+  main p:has(> img[src$="-wide.jpg"]) { display:block; }
+  main p img[src^="/images/travel/"][src$="-wide.jpg"] { width:100%; max-width:760px; height:auto; aspect-ratio:auto; margin:0 auto; }
   main table { display:block; overflow-x:auto; border-collapse:collapse; }
   main th, main td { border:1px solid var(--line); padding:8px 14px; text-align:left; }
   @media (prefers-reduced-motion: reduce) { .card { transition:none; } }

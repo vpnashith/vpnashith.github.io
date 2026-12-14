@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 5
 image: /images/travel/kodaikanal/cover.jpg
 title: "Kodaikanal"
 summary: "Two stays and a small trek up a nearby hill."

@@ -1,4 +1,5 @@
 ---
+order: 3
 image: /images/tiles/lantern.svg
 title: "Taiwan"
 summary: "An on-site duty trip from my office."

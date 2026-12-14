@@ -1,4 +1,5 @@
 ---
+order: 2
 image: /images/tiles/temple.svg
 title: "Thailand"
 summary: "My trip to Thailand."

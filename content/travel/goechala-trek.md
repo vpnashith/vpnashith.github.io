@@ -1,5 +1,6 @@
 ---
-image: /images/travel/goechala-cover.jpg
+order: 1
+image: /images/travel/goechala-trek/cover.jpg
 title: "Goechala Trek"
 summary: "An 11-day Himalayan trek in West Sikkim with Trek The Himalayas."
 ---
@@ -26,4 +27,5 @@ Close views of Kanchenjunga, the world's third-highest mountain, along with peak
 
 ## Photos
 
-![Three trekkers in an open valley with a snow-covered Himalayan peak behind them](/images/travel/goechala.jpg)
+![Three trekkers in an open valley with a snow-covered Himalayan peak behind them](/images/travel/goechala-trek/valley.jpg)
+![Three trekkers holding a Goechala Trek summit banner, with sunlit snow peaks behind them](/images/travel/goechala-trek/summit.jpg)

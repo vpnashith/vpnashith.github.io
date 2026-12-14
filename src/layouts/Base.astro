@@ -109,8 +109,16 @@ const path = Astro.url.pathname;
   .card p { margin:0 0 12px; }
   .card.note { border-top-width:1px; border-left:4px solid var(--blue); margin-bottom:16px; }
   pre { overflow-x:auto; padding:16px; border-radius:8px; }
+  .videos { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; }
+  .videos iframe { width:min(100%, 320px); aspect-ratio:9/16; border:0; border-radius:14px; background:#000; }
   main img { max-width:100%; height:auto; }
-  main p img[src^="/images/travel/"] { display:block; width:auto; max-height:80vh; margin:16px auto; border-radius:14px; }
+  main p:has(> img[src^="/images/travel/"]) { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 320px)); justify-content:center; gap:14px; max-width:none; }
+  main p img[src^="/images/travel/"] { display:block; width:100%; height:100%; aspect-ratio:9/16; object-fit:cover; border-radius:14px; }
+  /* three or more photos: rows of three, with a short last row centred */
+  @media (min-width:600px) {
+    main p:has(> img:nth-of-type(3)) { display:flex; flex-wrap:wrap; }
+    main p:has(> img:nth-of-type(3)) img { width:calc((100% - 28px) / 3); height:auto; }
+  }
   main table { display:block; overflow-x:auto; border-collapse:collapse; }
   main th, main td { border:1px solid var(--line); padding:8px 14px; text-align:left; }
   @media (prefers-reduced-motion: reduce) { .card { transition:none; } }

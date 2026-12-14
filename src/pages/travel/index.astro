@@ -7,7 +7,7 @@ import { site } from '../../data/site.js';
 if (!site.showTravel) return Astro.redirect('/');
 // newest first; trips without a date come last
 const trips = (await getCollection('travel')).sort(
-  (a, b) => (b.data.date ?? 0) - (a.data.date ?? 0) || a.id.localeCompare(b.id, undefined, { numeric: true }),
+  (a, b) => (b.data.date ?? 0) - (a.data.date ?? 0) || a.data.order - b.data.order,
 );
 ---
 <Base title="Travel">

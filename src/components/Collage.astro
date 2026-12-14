@@ -3,12 +3,11 @@ import { getCollection } from 'astro:content';
 import { formatDate } from '../data/formatDate.js';
 import { site } from '../data/site.js';
 
-const byName = (a, b) => a.id.localeCompare(b.id, undefined, { numeric: true });
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order)
   .map((p) => ({ type: 'Project', href: `/projects/${p.id}/`, ...p.data, meta: p.data.stack.slice(0, 3).join(' · ') }));
 const notes = (await getCollection('notes')).sort((a, b) => b.data.date - a.data.date)
   .map((n) => ({ type: 'Note', href: `/notes/${n.id}/`, ...n.data, meta: formatDate(n.data.date) }));
-const trips = (await getCollection('travel')).sort((a, b) => (b.data.date ?? 0) - (a.data.date ?? 0) || byName(a, b))
+const trips = (await getCollection('travel')).sort((a, b) => (b.data.date ?? 0) - (a.data.date ?? 0) || a.data.order - b.data.order)
   .map((t) => ({ type: 'Travel', href: `/travel/${t.id}/`, ...t.data, meta: formatDate(t.data.date) }));
 
 // take one of each in turn, so the types are mixed

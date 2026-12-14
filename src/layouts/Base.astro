@@ -9,6 +9,9 @@ const nav = [
   ['/now/', 'Now'],
 ];
 const path = Astro.url.pathname;
+// every page but Home gets a Back button; without history it goes one level up
+const parts = path.split('/').filter(Boolean);
+const parent = parts.length > 1 ? `/${parts[0]}/` : '/';
 ---
 <!doctype html>
 <html lang="en">
@@ -41,12 +44,22 @@ const path = Astro.url.pathname;
         </button>
       </nav>
     </div></header>
-    <main><slot /></main>
+    <main>
+      {parts.length > 0 && <a id="back" href={parent}>&larr; Back</a>}
+      <slot />
+    </main>
     <script is:inline>
       document.getElementById('theme-toggle').addEventListener('click', () => {
         const root = document.documentElement;
         root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
         try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+      });
+      // return to the previous page when the visitor came from this site
+      document.getElementById('back')?.addEventListener('click', (event) => {
+        if (document.referrer.startsWith(location.origin + '/') && history.length > 1) {
+          event.preventDefault();
+          history.back();
+        }
       });
     </script>
   </body>
@@ -84,6 +97,8 @@ const path = Astro.url.pathname;
   #theme-toggle .sun, :root[data-theme="dark"] #theme-toggle .moon { display:none; }
   :root[data-theme="dark"] #theme-toggle .sun { display:block; }
   main { flex:1; padding-block:48px 64px; }
+  #back { display:inline-block; margin:0 0 20px; padding:4px 14px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--navy); font-size:14px; font-weight:600; text-decoration:none; }
+  #back:hover, #back:focus-visible { border-color:var(--blue); color:var(--blue-dark); }
   h1 { font-size:clamp(2rem, 6vw, 3.5rem); line-height:1.12; margin:0 0 16px; }
   h2 { font-size:1.5rem; margin:44px 0 16px; }
   .hero { text-align:center; padding-block:32px 24px; }

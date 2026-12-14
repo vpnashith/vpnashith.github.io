@@ -14,7 +14,7 @@ const parts = path.split('/').filter(Boolean);
 const parent = parts.length > 1 ? `/${parts[0]}/` : '/';
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -25,8 +25,8 @@ const parent = parts.length > 1 ? `/${parts[0]}/` : '/';
       (() => {
         let saved;
         try { saved = localStorage.getItem('theme'); } catch {}
-        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        // dark unless the visitor has chosen light with the switch
+        document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark';
       })();
     </script>
     <title>{title ? `${title} · ${site.name}` : site.name}</title>
